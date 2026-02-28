@@ -4,6 +4,10 @@
 
 This is a hello world test text.
 
+This is another hello world test text.
+
+手动修改文件，会是什么效果呢？
+
 This is a starter template for building a SaaS application using **Next.js** with support for authentication, Stripe integration for payments, and a dashboard for logged-in users.
 
 **Demo: [https://next-saas-start.vercel.app/](https://next-saas-start.vercel.app/)**
